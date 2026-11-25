@@ -1100,3 +1100,22 @@ PermissionError: [Errno 13] Permission denied: 'data\\raw\\2026-02-14_infolink_p
 2026-11-18 18:39:42,683 - INFO - Nombre d'entrees apres dedoublonnage : 1482
 2026-11-18 18:39:42,686 - INFO - Sauvegarde historique terminee avec succes
 2026-11-18 18:39:42,686 - INFO - Scraping InfoLink termine avec succes
+2026-11-25 19:46:05,393 - INFO - Debut du scraping InfoLink
+2026-11-25 19:46:06,384 - INFO - Nombre de sections de tables trouvees: 7
+2026-11-25 19:46:06,385 - INFO - Traitement de la table: Polysilicon
+2026-11-25 19:46:06,385 - INFO - Traitement de la table: N Type Wafer
+2026-11-25 19:46:06,386 - INFO - Traitement de la table: P Type Cell
+2026-11-25 19:46:06,386 - INFO - Traitement de la table: N Type Cell
+2026-11-25 19:46:06,386 - INFO - Traitement de la table: Glass to Glass Bifacial N Type Module
+2026-11-25 19:46:06,387 - INFO - Traitement de la table: China Projects Glass to Glass Bifacial Module
+2026-11-25 19:46:06,387 - INFO - Traitement de la table: Region Module
+2026-11-25 19:46:06,388 - INFO - Total d'items extraits: 43
+2026-11-25 19:46:06,388 - INFO - Tentative de sauvegarde de 43 entrees
+2026-11-25 19:46:06,390 - INFO - Donnees brutes sauvegardees dans data/raw/2026-11-25_infolink_prices.csv
+2026-11-25 19:46:06,391 - INFO - Mise a jour du fichier historique data/processed/historical_infolink_prices.csv
+2026-11-25 19:46:06,391 - INFO - Lecture du fichier historique existant
+2026-11-25 19:46:06,393 - INFO - Nombre d'entrees historiques : 1482
+2026-11-25 19:46:06,394 - INFO - Nombre d'entrees apres fusion : 1525
+2026-11-25 19:46:06,396 - INFO - Nombre d'entrees apres dedoublonnage : 1525
+2026-11-25 19:46:06,400 - INFO - Sauvegarde historique terminee avec succes
+2026-11-25 19:46:06,400 - INFO - Scraping InfoLink termine avec succes
