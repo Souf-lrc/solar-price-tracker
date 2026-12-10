@@ -902,3 +902,21 @@ PermissionError: [Errno 13] Permission denied: 'data\\processed\\historical_ener
 2026-12-03 12:16:41,866 - INFO - Nombre d'entrees apres dedoublonnage : 731
 2026-12-03 12:16:41,869 - INFO - Sauvegarde historique terminee avec succes
 2026-12-03 12:16:41,869 - INFO - Scraping EnergyTrend termine avec succes
+2026-12-10 00:35:29,760 - INFO - Debut du scraping EnergyTrend
+2026-12-10 00:35:30,601 - INFO - Nombre total de tables trouvees: 7
+2026-12-10 00:35:30,601 - INFO - Traitement de la table: Polysilicon (Per KG)
+2026-12-10 00:35:30,602 - INFO - Traitement de la table: Wafer (Per Pcs.)
+2026-12-10 00:35:30,602 - INFO - Traitement de la table: Cell (Per Watt)
+2026-12-10 00:35:30,602 - INFO - Traitement de la table: Module (Per Watt)
+2026-12-10 00:35:30,603 - INFO - Traitement de la table: China Projects Module (Per Watt)
+2026-12-10 00:35:30,603 - INFO - Traitement de la table: PV Glass
+2026-12-10 00:35:30,603 - INFO - Total d'items extraits: 17
+2026-12-10 00:35:30,603 - INFO - Tentative de sauvegarde de 17 entrees
+2026-12-10 00:35:30,605 - INFO - Donnees brutes sauvegardees dans data/raw/2026-12-10_energytrend_prices.csv
+2026-12-10 00:35:30,605 - INFO - Mise a jour du fichier historique data/processed/historical_energytrend_prices.csv
+2026-12-10 00:35:30,605 - INFO - Lecture du fichier historique existant
+2026-12-10 00:35:30,606 - INFO - Nombre d'entrees historiques : 731
+2026-12-10 00:35:30,608 - INFO - Nombre d'entrees apres fusion : 748
+2026-12-10 00:35:30,608 - INFO - Nombre d'entrees apres dedoublonnage : 748
+2026-12-10 00:35:30,611 - INFO - Sauvegarde historique terminee avec succes
+2026-12-10 00:35:30,611 - INFO - Scraping EnergyTrend termine avec succes

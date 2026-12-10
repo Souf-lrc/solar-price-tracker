@@ -1,0 +1,19 @@
+source,category,item_name,high,low,avg,avg_chg,avg_chg_pct,avg_cny,date
+pvinsights,PV PolySilicon,PV Grade PolySilicon  (9N/9N+),23.00,3.90,4.71,-0.12,-2.48%,35.5,2026-12-10
+pvinsights,Solar PV Wafer,156 mm Multi Solar Wafer,0.165,0.055,0.071,0,0%,0.54,2026-12-10
+pvinsights,Solar PV Wafer,182mm Mono Solar Wafer,0.300,0.105,0.122,-0.005,-3.94%,0.92,2026-12-10
+pvinsights,Solar PV Wafer,210mm Mono Solar Wafer,0.405,0.145,0.175,-0.007,-3.85%,1.32,2026-12-10
+pvinsights,Solar PV Wafer,182.2mm x 183.75mm N Mono Wafer,0.310,0.105,0.114,-0.004,-3.39%,0.86,2026-12-10
+pvinsights,Solar PV Cell,Multi Cell Price,0.110,0.025,0.032,-0.002,-5.88%,0.241,2026-12-10
+pvinsights,Solar PV Cell,Poly PERC Cell,0.090,0.028,0.034,-0.002,-5.56%,0.256,2026-12-10
+pvinsights,Solar PV Cell,China Mono PERC Cell,0.085,0.030,0.034,-0.002,-5.56%,0.256,2026-12-10
+pvinsights,Solar PV Cell,166mm Mono PERC Cell,0.105,0.030,0.035,-0.002,-5.41%,0.264,2026-12-10
+pvinsights,Solar PV Cell,182mm Mono PERC Cell,0.120,0.030,0.035,-0.002,-5.41%,0.264,2026-12-10
+pvinsights,Solar PV Cell,210mm Mono PERC Cell,0.120,0.030,0.036,-0.003,-7.69%,0.271,2026-12-10
+pvinsights,Solar PV Cell,182mm N-Mono Cell,0.120,0.030,0.035,-0.002,-5.41%,0.264,2026-12-10
+pvinsights,Solar PV Module,Poly Module,0.290,0.065,0.079,0,0%,0.595,2026-12-10
+pvinsights,Solar PV Module,182mm 550/595Wp PERC Module,0.300,0.075,0.080,-0.001,-1.23%,0.603,2026-12-10
+pvinsights,Solar PV Module,210mm 600/660Wp PERC Module,0.300,0.078,0.083,-0.001,-1.19%,0.626,2026-12-10
+pvinsights,Solar PV Module,Mono PERC Module in China,0.085,0.075,0.078,-0.001,-1.27%,0.588,2026-12-10
+pvinsights,Solar PV Module,182mm 580/625Wp N-Mono Module,0.170,0.075,0.085,-0.001,-1.16%,0.641,2026-12-10
+pvinsights,Solar PV Module,ThinFilm Solar Module,0.340,0.120,0.200,0,0%,1.507,2026-12-10

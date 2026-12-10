@@ -526,3 +526,19 @@ PermissionError: [Errno 13] Permission denied: 'data\\raw\\2026-02-14_pvinsights
 2026-12-03 12:16:45,069 - INFO - Nombre d'entrees apres dedoublonnage : 540
 2026-12-03 12:16:45,071 - INFO - Sauvegarde historique terminee avec succes
 2026-12-03 12:16:45,071 - INFO - Scraping PVInsights termine avec succes
+2026-12-10 00:35:32,358 - INFO - Debut du scraping PVInsights
+2026-12-10 00:35:33,459 - INFO - Tables de prix trouvees: 4
+2026-12-10 00:35:33,459 - INFO - Traitement de la table: PV PolySilicon
+2026-12-10 00:35:33,459 - INFO - Traitement de la table: Solar PV Wafer
+2026-12-10 00:35:33,460 - INFO - Traitement de la table: Solar PV Cell
+2026-12-10 00:35:33,460 - INFO - Traitement de la table: Solar PV Module
+2026-12-10 00:35:33,460 - INFO - Total d'items extraits: 18
+2026-12-10 00:35:33,460 - INFO - Tentative de sauvegarde de 18 entrees
+2026-12-10 00:35:33,462 - INFO - Donnees brutes sauvegardees dans data/raw/2026-12-10_pvinsights_prices.csv
+2026-12-10 00:35:33,463 - INFO - Mise a jour du fichier historique data/processed/historical_pvinsights_prices.csv
+2026-12-10 00:35:33,463 - INFO - Lecture du fichier historique existant
+2026-12-10 00:35:33,464 - INFO - Nombre d'entrees historiques : 540
+2026-12-10 00:35:33,465 - INFO - Nombre d'entrees apres fusion : 558
+2026-12-10 00:35:33,466 - INFO - Nombre d'entrees apres dedoublonnage : 558
+2026-12-10 00:35:33,468 - INFO - Sauvegarde historique terminee avec succes
+2026-12-10 00:35:33,468 - INFO - Scraping PVInsights termine avec succes
